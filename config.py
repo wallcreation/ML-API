@@ -1,0 +1,1 @@
+IRIS_MODEL_PATH = "data/iris_model.pkl"
